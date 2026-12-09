@@ -40,8 +40,8 @@ Run from the repository root with Python 3.11 or later. Developed and tested
 with Python 3.14.4, pandas 3.1.0, numpy 2.5.4, scipy 1.18.1, statsmodels
 0.15.0, matplotlib 3.11.2 and seaborn 0.13.2; exact versions are recorded in
 `results/results_summary.json` (key `software`). The pipeline reads
-`data/*.xlsx`, regenerates the contrast tables, all results, and the
-manuscript figures in `output/` (created on run).
+The pipeline reads `data/*.xlsx` and regenerates the contrast tables and all
+results in `output/` (created on run).
 
 ## Provenance and attribution
 
