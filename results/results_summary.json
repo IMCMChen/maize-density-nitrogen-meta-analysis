@@ -1,0 +1,202 @@
+{
+  "screening": {
+    "workbook_studies": 64,
+    "treatment_rows": 589,
+    "control_rows": 128,
+    "candidate_studies": 22,
+    "candidate_treatment_arms": 333,
+    "unique_contrast_studies": 16,
+    "contrast_studies_china": 15,
+    "contrast_studies_serbia": 1,
+    "density_contrast_count": 196,
+    "density_studies": 14,
+    "nitrogen_contrast_count": 175,
+    "nitrogen_studies": 9
+  },
+  "density_overall": {
+    "k": 14,
+    "mu": 0.10165057333424711,
+    "se": 0.030505437126898176,
+    "ci_low": 0.041859916565526685,
+    "ci_high": 0.16144123010296754,
+    "tau2": 0.012076065496136042,
+    "i2": 99.08411757127715,
+    "h2": 109.18431980341,
+    "q": 1419.3961574443301,
+    "q_df": 13,
+    "q_p": 1.0164829317574148e-295,
+    "pi_low": -0.12188093640608268,
+    "pi_high": 0.3251820830745769,
+    "response_pct": 10.699659001102834,
+    "response_pct_ci_low": 4.274839674246023,
+    "response_pct_ci_high": 17.52033895466216,
+    "response_pct_pi_low": -11.474623627722657,
+    "response_pct_pi_high": 38.42826774807191
+  },
+  "density_response_pct": 10.699659001102834,
+  "nitrogen_overall": {
+    "k": 9,
+    "mu": 0.322541251573784,
+    "se": 0.035641388511437895,
+    "ci_low": 0.2526841300913657,
+    "ci_high": 0.3923983730562023,
+    "tau2": 0.010973404129212865,
+    "i2": 99.50979438355267,
+    "h2": 203.99603073651213,
+    "q": 1631.968245892097,
+    "q_df": 8,
+    "q_p": 0.0,
+    "pi_low": 0.10566468132103979,
+    "pi_high": 0.5394178218265282,
+    "response_pct": 38.0631842921221,
+    "response_pct_ci_low": 28.747653750338454,
+    "response_pct_ci_high": 48.05273961608299,
+    "response_pct_pi_low": 11.14491243625324,
+    "response_pct_pi_high": 71.50081311920675
+  },
+  "nitrogen_response_pct": 38.0631842921221,
+  "density_tau2": 0.012076065496136042,
+  "nitrogen_tau2": 0.010973404129212865,
+  "density_regression_fit": {
+    "tau2_weighting": 0.012076065496136042,
+    "r2_wls": 0.25539739406921314,
+    "r2_type": "in-sample weighted contrast-level R-squared",
+    "n_contrasts": 171,
+    "k_studies": 10
+  },
+  "nitrogen_regression_fit": {
+    "tau2_weighting": 0.010973404129212865,
+    "r2_wls": 0.2736312434801331,
+    "r2_type": "in-sample weighted contrast-level R-squared",
+    "n_contrasts": 175,
+    "k_studies": 9
+  },
+  "egger_density_study": {
+    "level": "study",
+    "k": 14,
+    "intercept": -6.370254042760763,
+    "intercept_p": 0.03939572245064567,
+    "slope": 0.19065874545258474
+  },
+  "egger_nitrogen_study": {
+    "level": "study",
+    "k": 9,
+    "intercept": 2.700567809196044,
+    "intercept_p": 0.6734640861161022,
+    "slope": 0.31851183874629824
+  },
+  "egger_density_contrast": {
+    "level": "contrast",
+    "k": 196,
+    "intercept": -3.0573999462450425,
+    "intercept_p": 0.021676381639706702,
+    "slope": 0.2163749666374542
+  },
+  "egger_nitrogen_contrast": {
+    "level": "contrast",
+    "k": 175,
+    "intercept": 3.110566811528863,
+    "intercept_p": 0.0055767368689552095,
+    "slope": 0.29011950633235173
+  },
+  "leave_one_study_out": {
+    "density_range_pct": [
+      8.103921362930633,
+      11.614079449893433
+    ],
+    "nitrogen_range_pct": [
+      34.374133636801155,
+      43.578185007967754
+    ]
+  },
+  "complete_case_sensitivity": {
+    "density": {
+      "k": 12,
+      "mu": 0.10544260597546942,
+      "se": 0.034514402678873575,
+      "ci_low": 0.03779437672487722,
+      "ci_high": 0.1730908352260616,
+      "tau2": 0.013199348717021536,
+      "i2": 99.1772313627283,
+      "h2": 121.54085057447213,
+      "q": 1336.9493563191934,
+      "q_df": 11,
+      "q_p": 4.809396295906572e-280,
+      "pi_low": -0.12968055526572053,
+      "pi_high": 0.3405657672166594,
+      "response_pct": 11.120232631905047,
+      "response_pct_ci_low": 3.8517667518177756,
+      "response_pct_ci_high": 18.897410091028277,
+      "response_pct_pi_low": -12.162402131046823,
+      "response_pct_pi_high": 40.57426887504947,
+      "n_contrasts": 188
+    },
+    "nitrogen": {
+      "k": 8,
+      "mu": 0.314019085039612,
+      "se": 0.03830405378025829,
+      "ci_low": 0.23894313963030578,
+      "ci_high": 0.38909503044891824,
+      "tau2": 0.01126540587339333,
+      "i2": 99.56794320321605,
+      "h2": 231.45105167736702,
+      "q": 1620.157361741569,
+      "q_df": 7,
+      "q_p": 0.0,
+      "pi_low": 0.0928549360861052,
+      "pi_high": 0.5351832339931188,
+      "response_pct": 36.89158621115249,
+      "response_pct_ci_low": 26.99063271876887,
+      "response_pct_ci_high": 47.564477585564326,
+      "response_pct_pi_low": 9.730254472009548,
+      "response_pct_pi_high": 70.77611334789624,
+      "n_contrasts": 169
+    }
+  },
+  "pareto_windows": [
+    {
+      "target_density_bin": "60-75k",
+      "target_n_bin": "150-224",
+      "n": 13,
+      "k": 3,
+      "mean_lnrr_weighted": 0.46379219758624063,
+      "se_lnrr_weighted": 0.07559251896982933,
+      "tau2_lnrr": 0.015990020720049392,
+      "yield_pct": 59.00925110442026,
+      "yield_pct_low": 37.11240260299482,
+      "yield_pct_high": 84.40302596109801,
+      "mean_inp_weighted": 23.80294415041199,
+      "se_inp_weighted": 1.8524590665181535,
+      "tau2_inp": 8.017694779249537,
+      "inp_ci_low": 20.172124380036408,
+      "inp_ci_high": 27.43376392078757
+    },
+    {
+      "target_density_bin": "60-75k",
+      "target_n_bin": "<150",
+      "n": 6,
+      "k": 3,
+      "mean_lnrr_weighted": 0.33102316812047095,
+      "se_lnrr_weighted": 0.04473416806599549,
+      "tau2_lnrr": 0.005271187629371427,
+      "yield_pct": 39.23920510412871,
+      "yield_pct_low": 27.55075766345818,
+      "yield_pct_high": 51.998754011195736,
+      "mean_inp_weighted": 24.330051295944997,
+      "se_inp_weighted": 5.0924087132832705,
+      "tau2_inp": 74.03033082802452,
+      "inp_ci_low": 14.348930217909787,
+      "inp_ci_high": 34.311172373980206
+    }
+  ],
+  "software": {
+    "python": "3.14.4",
+    "pandas": "3.1.0",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "statsmodels": "0.15.0",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2"
+  },
+  "aggregation": "within-study GLS with full shared-arm covariance; DerSimonian-Laird across studies"
+}

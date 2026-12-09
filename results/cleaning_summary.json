@@ -1,0 +1,13 @@
+{
+  "n_arms": 717,
+  "n_arms_initial": 717,
+  "n_yield_missing_excluded": 7,
+  "yield_cv_median": 0.04027780594139714,
+  "yield_cv_above_1_count": 0,
+  "yield_sd_imputed_count": 65,
+  "yield_sd_imputed_fraction": 0.09065550906555091,
+  "yield_var_inf_replaced": 0,
+  "yield_var_nan_remaining": 7,
+  "density_unit_scaled_count": 19,
+  "n_genotype_studies": 10
+}
