@@ -59,5 +59,5 @@ corresponding primary studies.
 ## Citation
 
 If you use this dataset or code, please cite the accompanying manuscript and
-this repository (a versioned DOI is available via the Zenodo–GitHub
-integration; use the release tagged `v1.0`).
+this repository: https://github.com/IMCMChen/maize-density-nitrogen-meta-analysis
+(public release v1.0).
