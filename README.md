@@ -21,7 +21,7 @@ included.
 | `results/results_summary.json` | Pooled estimates, heterogeneity statistics, Egger tests, leave-one-study-out ranges, complete-case sensitivity, Pareto window audit, and software versions. |
 | `results/cleaning_summary.json` | Data-cleaning audit (imputation counts, unit rescaling counts, excluded records). |
 | `results/tables/*.csv` | Subgroup summaries (with Q/I²/τ²), model coefficients, complete leave-one-study-out tables, and density–N cell summaries with INP confidence intervals. |
-| `scripts/run_analysis.py` | Full analysis pipeline: contrast reconstruction with shared-arm covariance, within-study GLS aggregation, DerSimonian–Laird synthesis, WLS meta-regressions with study-clustered robust SEs, Egger tests, leave-one-study-out and complete-case sensitivity analyses, and all manuscript figures. |
+| `scripts/run_analysis.py` | Analysis pipeline: contrast reconstruction with shared-arm covariance, within-study GLS aggregation, DerSimonian–Laird synthesis, WLS meta-regressions with study-clustered robust SEs, Egger tests, leave-one-study-out and complete-case sensitivity analyses. |
 
 In `data/arms_clean.csv`, the `note` column preserves the original Chinese
 data-extraction notes recorded while compiling the workbook. These notes
@@ -32,7 +32,7 @@ kept verbatim to maintain faithful provenance.
 ## Reproducibility
 
 ```bash
-pip install pandas numpy scipy statsmodels matplotlib seaborn openpyxl
+pip install pandas numpy scipy statsmodels openpyxl
 python scripts/run_analysis.py
 ```
 
